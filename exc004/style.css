@@ -1,12 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Passion+One:wght@400;700;900&family=Space+Grotesk:wght@300..700&family=Sriracha&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
 *{
     padding: 0;
     margin: 0;
     box-sizing: border-box;
+    font-family: "Space Grotesk", sans-serif;
 }
 
 header{
     height: 70px;
-    background-color: chocolate;
+    /*background-color: chocolate;*/
     display: flex;
     border-bottom: 1px solid black;
 }
@@ -14,7 +17,7 @@ header{
 .logo{
     height: 100%;
     width: 20%;
-    background-color: rgb(152, 152, 249);
+    /*background-color: rgb(152, 152, 249);*/
     display: flex;
     background-size: cover;
 }
@@ -22,7 +25,7 @@ header{
 .menu{
     height: 100%;
     width: 80%;
-    background-color: rgb(255, 122, 122);
+    /*background-color: rgb(255, 122, 122);*/
     font-size: medium;
     display: flex;
     justify-content: end;
@@ -37,17 +40,15 @@ a{
 }
 
 .carro{
-    width: 100vp;
+    width: 100vw;
     height: 500px;
-    background-color: white;
     display: flex;
     justify-content: center;
 }
 
 .containernome{
-    background-color: white;
     margin-top: 40px;
-    margin-left: 70px;
+    margin-left: 40px;
 }
 
 .nomecarro{
@@ -60,36 +61,34 @@ a{
 }
 
 .containercaracteristicas{
-    background-color: rgb(250, 150, 150);
-    height: 300px;
+    padding-top: 10px;
+    /*background-color: rgb(250, 150, 150);*/
+    height: 200px;
     display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 10px;
 }
 
 .box{
     border-right: 1px solid black;
-    background-color: aquamarine;
-}
+    /*background-color: aquamarine;*/
+    height: 70%; /*70% altura do pai*/
+    width: 50px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
 
-/*
-.box2{
-    width: 150px;
-    background-color: greenyellow;
-}
-
-.box3{
-    width: 150px;
-    background-color: rgb(162, 255, 255);
-}
-
-.box4{
-    width: 400px;
-    background-color: rgb(203, 255, 125);
-}
-*/
-
-.box{
     flex-grow: 1;
 }
+
+.boxmaior{
+    width: 300px;
+}
+
+.textosuperior{
+    font-weight: bold;
+    font-size: 40px;
+}
+
+
