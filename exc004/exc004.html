@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>exc004: Box Model 2</title>
+    <link rel="stylesheet" href="style.css">
 
     <!--
     Objetivo: dominar o Box Model trabalhando com vários elementos na mesma página.
@@ -18,63 +19,47 @@
     
     <!--font awesome cdn-->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
-
-    <style>
-
-        body{
-            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-        }
-
-        header{
-            display: flex;
-            justify-content: right; /*Alinha o conteúdo a direita*/
-            border-bottom: 1px solid rgb(104, 104, 104);
-            margin: -10px;
-            padding: 10px;
-        }
-
-        .iconesConfiguracoes{
-            color: black;
-            align-content: center; /*Alinha o icone ao centro na vertical*/
-            margin-right: 10px;
-            font-size: 25px;
-        }
-
-        a{
-            text-decoration: none;
-            color: black;
-            padding: 10px;
-            font-size: 25px;
-        }
-
-        img{
-            display: flex;
-            margin: auto;
-            margin-top: 10px;
-        }
-
-        .posicaoNome{
-            display: flex;
-            align-items: center;
-        }
-
-    </style>
+    
 </head>
 <body>
     <header>
+        <div class="logo">
+            <img src="imagens/logoporsche.jpg" alt="">
+        </div>
+       <div class="menu">
         <a href="#">Home</a>
         <a href="#">Models</a>
         <a href="#">Shop</a>
         <a href="#">Porsche world</a>
         <i class="fa-solid fa-magnifying-glass iconesConfiguracoes"></i>
+       </div>
     </header>
     <main>
-        <img src="imagens/carro2.webp" alt="">
-        <div class="posicaoNome">
-            <h1>911 GT3 RS</h1>
-            <p>FROM 184 550 $</p>
+        <div class="carro">
+            
+            <div class="containernome">
+                <p class="nomecarro">911 gt3 rs</p>
+                <p class="precocarro">from 184 550 $</p>
+            </div>
+            <img src="imagens/carro2.webp" alt="">
         </div>
-        
+        <div class="containercaracteristicas">
+            <div class="box box1">
+                <p class="textosuperior">518 hp</p>
+                <p>max horsepower</p>
+            </div>
+            <div class="box">
+                <p class="textosuperior">3.0 s</p>
+                <p>0 - 60 mph</p>
+            </div>
+            <div class="box">
+                <p class="textosuperior">296 km/h.</p>
+                <p>top speed</p>
+            </div>
+            <div class="box">
+                <p>The GT3 and S/T models get tuner up to 518 horsepower and come with more aero elements to increase downforce to stick them to the road.</p>
+            </div>
+        </div>
     </main>
 
 </body>
