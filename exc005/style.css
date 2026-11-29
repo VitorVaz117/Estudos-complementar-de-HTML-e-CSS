@@ -1,0 +1,94 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(36, 87, 40);
+}
+
+header{
+    height: 90px;
+    width: 100vw;
+}
+
+.containerheader{
+    padding: 10px;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+}
+
+.boxlogo{
+    width: 100px;
+    height: 100%;/*altura do pai*/
+    background-color: rgb(0, 0, 0);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.boxopcoes{
+    width: 100px;
+    height: 100%;/*altura do pai*/
+    background-color: rgb(0, 0, 0);
+    display: flex;
+    justify-content: center;
+    gap: 7px;
+    align-items: center;
+}
+
+.icones{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    font-size: 10px;
+}
+
+.containermenuprincipal{
+    margin-top: 200px;
+    margin-left: 800px;
+    height: 400px;
+    width: 600px;
+    border: 2px solid white;
+
+}
+
+.containermenuprincipallinha1{
+    display: flex;
+    justify-content: space-between;
+}
+
+.quadrado{
+    width: 130px;
+    height: 130px;
+    background-color: white;
+    text-transform: uppercase;
+    font-size: 15px;
+}
+
+.retangulo{
+    width: 300px;
+    height: 130px;
+    background-color: white;
+    text-transform: uppercase;
+    font-size: 15px;
+}
+
+.quadradotitulo{
+    padding: 10px 5px;
+    font-weight: bold;
+}
+
+.retangulotitulo{
+    padding: 10px 5px;
+    font-weight: bold;
+}
+
+.retangulosubtitulo{
+    padding: 0px 5px;
+    color: grey;
+}
