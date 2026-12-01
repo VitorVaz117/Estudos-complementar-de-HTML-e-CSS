@@ -6,11 +6,11 @@
 }
 
 .containerheader{
-    height: 50px;
+    min-height: 50px; /*resposividade*/
     display: flex;
     justify-content: space-between;
     /*background-color: rgb(214, 142, 97);*/
-    flex-wrap: wrap;
+    flex-wrap: wrap; /*resposividade*/
 }
 
 .logo{
@@ -27,6 +27,7 @@
     display: flex;
     justify-content: center;
     align-items: center;
+    flex-wrap: wrap; /*resposividade: se não houver espaço suficiente, os links poderão quebrar de linha.*/
 }
 
 .menu a{
@@ -40,14 +41,16 @@
 
 .bannerprincipal{
     width: 100%;
-    height: 400px;
+    min-height: 400px; /*resposividade*/
+    
     background: #044554;
     background: linear-gradient(107deg, rgba(4, 69, 84, 1) 0%, rgba(0, 212, 255, 1) 99%);
-    display: flex;
 
+    display: flex;
     flex-direction: column;/*inverte a lógica de justify-content e align-items*/
     align-items: center;
     justify-content: center;
+    text-align: center; /*resposividade*/
 }
 
 .bannerprincipal h1{
@@ -66,4 +69,25 @@
     border-radius: 20px;
     padding: 10px 20px;
     font-weight: bold
+}
+
+@media (max-width: 600px){
+
+    .containerheader{
+        flex-direction: column;
+    }
+
+    .menu{
+        gap: 15px;
+    }
+
+    .bannerprincipal h1{
+        font-size: 25px;
+    }
+
+    .bannerprincipal p{
+        font-size: 14px;
+        padding-bottom: 30px;
+    }
+
 }
