@@ -71,23 +71,3 @@
     font-weight: bold
 }
 
-@media (max-width: 600px){
-
-    .containerheader{
-        flex-direction: column;
-    }
-
-    .menu{
-        gap: 15px;
-    }
-
-    .bannerprincipal h1{
-        font-size: 25px;
-    }
-
-    .bannerprincipal p{
-        font-size: 14px;
-        padding-bottom: 30px;
-    }
-
-}
