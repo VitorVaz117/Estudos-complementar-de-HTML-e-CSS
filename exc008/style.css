@@ -1,0 +1,66 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(138, 131, 140);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.containerfundo{
+    min-width: 1440px;
+    min-height: 400px;
+    background-color: rgb(138, 225, 156);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.containerprincipal{
+    min-width: 1300px;
+    height: 350px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
+    border: 1px solid blue;
+    display: flex;
+    padding: 20px;
+    gap: 20px;
+}
+
+.boximg{
+    width: 100%;
+    height: 100%;
+    background-color: rgb(32, 106, 197);
+}
+
+.boxtitle{
+    width: 100%;
+    height: 100%;
+    background-color: rgb(127, 31, 216);
+}
+
+
+@media (max-width: 2000px){
+
+    .containerprincipal{      
+        background-color: rgb(194, 255, 88);/*Desktop*/
+    }
+}
+
+@media (max-width: 768px){
+
+    .containerprincipal{
+        background-color: rgb(255, 180, 88);/*Tablet*/
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 320px){
+    .containerprincipal{
+        background-color: rgb(255, 88, 88);/*celular*/
+    }
+}
