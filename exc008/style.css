@@ -15,7 +15,7 @@ body{
 .containerfundo{
     /*min-width: 1440px; Mesmo que você abra a página em um celular com 375px de largura, o .containerfundo continuará tendo pelo menos 1440px.*/
     width: 100%;
-    min-height: 400px;
+    min-height: 500px;
     background-color: rgb(138, 225, 156);
     display: flex;
     justify-content: center;
@@ -24,8 +24,8 @@ body{
 
 .containerprincipal{
     /*min-width: 1300px;/*min-width: 1300px; Mesmo que você abra a página em um celular com 375px de largura, o .containerprincipal continuará tendo pelo menos 1300px.*/
-    width: 90%;
-    max-width: 1300px;
+    width: 80%;
+    height: 400px;
     background-color: rgb(255, 255, 255);
     border-radius: 10px;
     border: 1px solid blue;
@@ -37,13 +37,15 @@ body{
 .boximg{
     width: 100%;
     height: 100%;
-
-    background-color: rgb(32, 106, 197);
+    background-image: url(logoporsche.jpg);
+    flex-grow: 1;
+    background-size: cover;
 }
 
 .boxtitle{
     width: 100%;
     height: 100%;
+    flex-grow: 1;
     background-color: rgb(127, 31, 216);
 }
 
@@ -68,11 +70,13 @@ a{
     .containerprincipal{
         background-color: rgb(255, 180, 88);/*Tablet*/
         flex-direction: column;
+        height: 1000px;
     }
 }
 
 @media (max-width: 320px){
     .containerprincipal{
+
         background-color: rgb(255, 88, 88);/*celular*/
     }
 }
